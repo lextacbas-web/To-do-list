@@ -1,0 +1,30 @@
+/* Remove text decoration from all anchor elements */
+a {
+    text-decoration: none;
+}
+
+/* Unvisited links */
+a:link {
+    color: #2563eb;
+}
+
+/* Visited links */
+a:visited {
+    color: #7c3aed;
+}
+
+/* Hovered links */
+a:hover {
+    color: #059669;
+}
+
+/* Focused links */
+a:focus {
+    outline: 2px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+/* Active (clicked) links */
+a:active {
+    color: #dc2626;
+}
